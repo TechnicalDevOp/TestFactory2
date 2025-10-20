@@ -1,0 +1,33 @@
+# Docker ignore file for Test Factory
+# Ignore Python virtual environment
+.venv/
+venv/
+env/
+
+# Ignore Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Ignore IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
+# Ignore git files
+.git/
+.gitignore
+
+# Ignore Docker files themselves (optional)
+# Dockerfile
+# .dockerignore
+
+# Ignore any test output or logs
+*.log
+test_results/
